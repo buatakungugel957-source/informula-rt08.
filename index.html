@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFORMULA - RT 08 RW 08 Lamepayung</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav id="top-nav" class="hidden">
+        <button onclick="showPage('home')" class="btn-back">← Kembali</button>
+    </nav>
+
+    <header id="main-header">
+        <div class="banner">
+            <div class="overlay">
+                <h1>INFORMULA</h1>
+                <p>Informasi Warga RT 08.RW.08 Lamepayung Kuningan</p>
+            </div>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="home-page" class="page">
+            <div class="menu-grid">
+                <div class="card" onclick="showPage('kerti')">
+                    <div class="icon">🤝</div>
+                    <h3>Kerti</h3>
+                    <p>Kerja Bakti</p>
+                </div>
+                <div class="card" onclick="showPage('sampah')">
+                    <div class="icon" style="color: green;">♻️</div>
+                    <h3>Jadwal Sampah</h3>
+                </div>
+                <div class="card" onclick="showPage('ramadhan')">
+                    <div class="icon">🌙</div>
+                    <h3>Info Ramadhan</h3>
+                </div>
+                <div class="card" onclick="showPage('zakat')">
+                    <div class="icon" style="color: green;">🤲</div>
+                    <h3>Zakat</h3>
+                </div>
+                <div class="card" onclick="showPage('admin')">
+                    <div class="icon">📝</div>
+                    <h3>Administrasi</h3>
+                </div>
+                <div class="card" onclick="showPage('koperasi')">
+                    <div class="icon">🏦</div>
+                    <h3>Koperasi</h3>
+                </div>
+            </div>
+            
+            <div class="extra-menu">
+                <button class="btn-info" onclick="alert('Fitur Berita Segera Hadir')">Berita</button>
+                <button class="btn-info" onclick="alert('Fitur Galeri Segera Hadir')">Galeri</button>
+                <button class="btn-info" onclick="showPage('kontak')">Kontak Pengurus</button>
+            </div>
+
+            <div class="admin-login-area">
+                <button class="btn-admin" onclick="loginAdmin()">Login Admin</button>
+            </div>
+        </section>
+
+        <section id="kerti" class="page hidden">
+            <h2>Kegiatan Kerja Bakti (Kerti)</h2>
+            <div class="info-box">
+                <p><strong>Jadwal:</strong> Minggu ke-2 setiap bulan</p>
+                <p><strong>Lokasi:</strong> Area Gang RT 08</p>
+                <p>Laporan Keuangan: Saldo Terakhir Rp 500.000</p>
+            </div>
+        </section>
+
+        <section id="sampah" class="page hidden">
+            <h2>Jadwal Pengangkutan Sampah</h2>
+            <div class="info-box center">
+                <p class="big-text">♻️</p>
+                <p><strong>Petugas:</strong> Bpk Eka</p>
+                <hr>
+                <p>Selasa | Jumat | Minggu</p>
+            </div>
+        </section>
+
+        <section id="zakat" class="page hidden">
+            <h2>Penerimaan Zakat</h2>
+            <div class="info-box">
+                <p><strong>Petugas:</strong></p>
+                <ul>
+                    <li>Ketua: Heru W, S.Pd</li>
+                    <li>Divisi: Ust Ahdiat</li>
+                    <li>Anggota: Rizqif (QQ), Eka</li>
+                </ul>
+                <p class="highlight">Dibuka: 10 Maret 2026 - 19 Maret 2026</p>
+            </div>
+            <h3>Warga Sudah Membayar:</h3>
+            <ul id="daftar-zakat">
+                <li>Bpk. Ahmad</li>
+                <li>Ibu Aminah</li>
+            </ul>
+        </section>
+
+        <section id="kontak" class="page hidden">
+            <h2>Kontak Pengurus RT</h2>
+            <div class="info-box">
+                <p>Ketua RT: 0812-XXXX-XXXX</p>
+                <p>Sekretaris: 0857-XXXX-XXXX</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RT 08 RW 08 Lamepayung</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
